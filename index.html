@@ -1,89 +1,121 @@
-
-!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <title>Epstein Client Shop</title>
-  <style>
-    body {
-      background-color: #4b0000; /* dunkelrot */
-      color: white;
-      font-family: Arial, sans-serif;
-      margin: 0;
-    }
-    header {
-      background: #330000;
-      padding: 20px;
-      text-align: center;
-    }
-    .container {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      padding: 20px;
-    }
-    .card {
-      background: #660000;
-      width: 300px;
-      border-radius: 12px;
-      padding: 20px;
-      text-align: center;
-    }
-    .card img {
-      width: 100%;
-      border-radius: 8px;
-      margin-bottom: 15px;
-    }
-    .price {
-      color: #ff4d4d;
-      font-size: 18px;
-      font-weight: bold;
-      margin: 5px 0;
-    }
-    .button {
-      display: block;
-      background: #ff1a1a;
-      color: black;
-      text-decoration: none;
-      padding: 12px;
-      text-align: center;
-      border-radius: 8px;
-      margin-top: 10px;
-      font-weight: bold;
-    }
-    footer {
-      text-align: center;
-      font-size: 12px;
-      color: #ff9999;
-      padding: 20px;
-    }
-  </style>
+<meta charset="UTF-8">
+<title>Epstein Client</title>
+
+
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: linear-gradient(rgba(20,0,0,0.85), rgba(10,0,0,0.95)), url('moon_red_cloudy_sky_hd_dark_aesthetic-1920x1080.jpg');
+background-size: cover;
+background-position: center;
+color: white;
+text-align: center;
+}
+
+
+header {
+background: rgba(0,0,0,0.6);
+padding: 20px;
+font-size: 28px;
+color: red;
+}
+
+
+.hero {
+margin-top: 80px;
+}
+
+
+.images {
+margin-top: 50px;
+display: flex;
+justify-content: center;
+gap: 30px;
+flex-wrap: wrap;
+}
+
+
+.images img {
+width: 300px;
+height: 180px;
+object-fit: cover;
+border-radius: 12px;
+box-shadow: 0 0 20px rgba(255,0,0,0.6);
+transition: 0.3s;
+}
+
+
+.images img:hover {
+transform: scale(1.05);
+box-shadow: 0 0 30px rgba(255,0,0,1);
+}
+
+
+button {
+padding: 15px 30px;
+font-size: 18px;
+margin: 10px;
+border: none;
+border-radius: 8px;
+background: darkred;
+color: white;
+cursor: pointer;
+}
+
+
+button:hover {
+background: red;
+}
+</style>
+
+
 </head>
+
 <body>
 
-<header>
-  <h1>🟥 Epstein Client Shop</h1>
-  <p>Fan-Mod – nicht offiziell von Mojang</p>
-</header>
+<header>EPSTEIN CLIENT</header>
 
-<div class="container">
 
-  <!-- Epstein Client Mod -->
-  <div class="card">
-    <img src="modbild.jpg" alt="Epstein Client Screenshot">
-    <h3>Epstein Client</h3>
-    <p class="price">1 Monat: 2 €</p>
-    <p class="price">5 Monate: 20 €</p>
-    <p class="price">1 Jahr: 50 €</p>
-    <a class="button" href="https://gumroad.com/l/deinmodlink" target="_blank">Jetzt Kaufen</a>
-    <p style="font-size:12px; color:#ff9999;">Digitaler Download – Fan-Mod, nicht offiziell von Mojang</p>
-  </div>
+<div class="hero">
+<h1>Epstein Client</h1>
+<h2>10€ / Month</h2>
 
+
+<p>
+Cheat client<br>
+You can fuck any nigga with that client<br>
+Only for Jewish people!!! <br>
+If you want to buy dm me <br>
+Dc:Pesaftt
+</p>
+
+
+<button onclick="paypal()">PayPal</button>
+<button onclick="crypto()">Crypto</button>
 </div>
 
-<footer>
-  © 2026 Epstein Client
-</footer>
+
+
+<div class="image-box">
+<image src="epstein.jfif"width="800">
+<p>UwU :3 </p>
+</div>
+
+<script>
+function paypal() {
+alert("PayPal Zahlung");
+}
+
+
+function crypto() {
+alert("Crypto Zahlung");
+}
+</script>
+
 
 </body>
 </html>
